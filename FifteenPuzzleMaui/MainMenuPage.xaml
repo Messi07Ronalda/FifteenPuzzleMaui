@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="FifteenPuzzleMaui.MainMenuPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Title="Пятнашки">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" Padding="30" VerticalOptions="Center">
+
+            <!-- Заголовок игры -->
+            <Label Text="ПЯТНАШКИ" 
+                   FontSize="32" 
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" 
+                   TextColor="#2E86AB"/>
+
+            <!-- Кнопка начала игры -->
+            <Button Text="Начать игру" 
+                    Clicked="OnStartGameClicked"
+                    HorizontalOptions="Center"
+                    WidthRequest="200"
+                    HeightRequest="50"
+                    BackgroundColor="#2E86AB"
+                    TextColor="White"
+                    FontSize="16"/>
+
+
+            <Button Text="Об игре"
+                    Clicked="OnAboutClicked"
+                    HorizontalOptions="Center"
+                    WidthRequest="200"
+                    HeightRequest="50"
+                    BackgroundColor="#17A2B8"
+                    TextColor="White"
+                    FontSize="16"/>
+
+            <Button Text="Выход" 
+                    Clicked="OnExitClicked"
+                    HorizontalOptions="Center"
+                    WidthRequest="200"
+                    HeightRequest="50"
+                    BackgroundColor="#6C757D"
+                    TextColor="White"
+                    FontSize="16"/>
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
